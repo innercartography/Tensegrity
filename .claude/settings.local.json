@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx --yes create-vite@latest tensegrity-app --template react-ts)",
+      "Bash(npm install:*)",
+      "Bash(cp -r tensegrity-app/* .)",
+      "Bash(cp tensegrity-app/.gitignore .)",
+      "Bash(rm -rf tensegrity-app)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx vercel:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
